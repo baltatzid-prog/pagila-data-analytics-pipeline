@@ -1,0 +1,36 @@
+CAPSTONE PROJECT
+
+Question 1: What's the percentage difference between May 2022 and June 2022 revenue?
+
+May 2022 revenue= 11,308.34
+June 2022 revenue= 10,910.47
+
+Percentage difference= ((10,910.47 - 11,308.34) / 11,308.34) * 100 = -3.52%
+
+Revenue decreased by 3.52% from May to June 2022.
+
+
+
+Question 2: What's the weekday with the highest average revenue?
+
+Tuesday has the highest average daily revenue, at 19.46.
+
+
+
+Question 3: Which are the top 5 customers by revenue for June 2022?
+ 
+  Rank     Customer ID     Total Revenue  
+   1           569             58.88
+   2           200             56.91
+   3           204             55.89
+   4           80              51.91
+   5           178             50.91
+
+
+Question 4: Which month has the most unique customers?
+
+May 2022, with 595 unique customers with positive revenue.
+
+
+
+All results were validated using SQL queries in Google BigQuery.
