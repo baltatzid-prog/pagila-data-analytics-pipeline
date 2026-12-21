@@ -1,6 +1,6 @@
 # Pagila – End-to-End Data Analytics Pipeline
 
-*Data Engineering | Data Analytics | Business Intelligence*
+*Data Analytics | Business Intelligence*
 
 ---
 
