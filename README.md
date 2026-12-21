@@ -8,13 +8,15 @@
 
 ### 1.1 Project Background
 
-This educational Capstone Project was developed as part of the Data Analytics in Modern Corporate Business program at the Hellenic University.
-The goal of the project was to design and implement an end-to-end data analytics pipeline using the Pagila PostgreSQL dataset that representing a DVD rental business.
+This educational Capstone Project was developed as part of the Data Analytics in Modern Corporate Business program at the International Hellenic University.
+The goal of the project was to design and implement an end-to-end data analytics pipeline using the Pagila PostgreSQL dataset representing a DVD rental business.
 
 ### 1.2 Business Case & Objectives
 
 The analysis aims to provide a better understanding of the company's business performance by transforming raw transactional data into insights that support data-driven decision-making.
+
 Considering the company's need to monitor revenue trends and customer activity, the analysis focuses on identifying patterns over time, periods of higher revenue performance, and customers with the greatest contribution to total revenue. 
+
 These insights can support more effectice planning, targeted customer management and the identificution of opportunities to improve overall business performance.
 
 ### 1.3 Business Questions
